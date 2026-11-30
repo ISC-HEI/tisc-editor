@@ -174,5 +174,3 @@ docker builder prune -af || true
 
 echo "==> Disk usage after cleanup:"
 docker system df || true
-
-echo "==> Deployment completed (version $APP_VER)."
